@@ -1,0 +1,22 @@
+h1{
+    background-color: red;
+    color: white;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+.highlight, .error{
+    color:brown;
+    font-size: 1.70rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#important{
+    color:palevioletred;
+    background-color:bisque;
+    font-size: 1.65rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+padding: 20px 30px;
+margin: 10px;
+border: 25px;
+border-radius: 10px;
+}
